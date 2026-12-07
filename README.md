@@ -63,6 +63,13 @@ Tratamento de dados comerciais, conversão de datas e valores financeiros e cons
 
 ## 🤖 Projetos de automação e inteligência artificial
 
+### 🏛️ Consulta automatizada de margens consignáveis — Prefeitura
+**Python · Selenium · SQLite · Excel · Google Sheets API**
+
+Automação para consultas em lote em portal municipal autorizado, com tratamento de dados, controle de sucessos e falhas em SQLite, exportação para Excel e sincronização opcional com Google Sheets. Inclui demonstração local com dados fictícios e documentação de execução.
+
+[Ver repositório](https://github.com/DevCleyt/Consulta-margem-prefeitura)
+
 ### 📊 Relatórios automatizados de desempenho de campanhas
 **n8n · JavaScript · APIs · Google Sheets · IA generativa**
 
